@@ -29,3 +29,4 @@ Enter the imaginary part: 4
 3.0
 4.0
 ## Result
+Thus, the Python program to create a complex number and print its real and imaginary parts was executed successfully and the output was verified.
