@@ -17,3 +17,4 @@ print('a')
 T
 a
 ## Result
+Thus, the Python program to print character literals 'T' and 'a' was executed successfully and the output was verified.
