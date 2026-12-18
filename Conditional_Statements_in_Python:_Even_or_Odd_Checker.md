@@ -22,3 +22,4 @@ else:
 Enter a number: 8
 EVEN
 ## Result
+Thus, the Python program to check whether a given number is even or odd using if...else statements was executed successfully and the output was verified.
