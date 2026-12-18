@@ -15,3 +15,4 @@ print(men_stepped_on_the_moon)
 Enter a string: 12
 12
 ## Result
+Thus, the Python program to read and print a string using input() was executed successfully and the output was verified.
