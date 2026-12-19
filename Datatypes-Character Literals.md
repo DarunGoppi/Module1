@@ -8,13 +8,12 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 2. Print the character `'a'`.
 
 ## 🧾 Program
-
+~~~
 print('T')
 print('a')
-
+~~~
 ## Output
+<img width="542" height="70" alt="image" src="https://github.com/user-attachments/assets/4ca0a02c-9852-423d-b5c0-76a4b014c599" />
 
-T
-a
 ## Result
-Thus, the Python program to print character literals 'T' and 'a' was executed successfully and the output was verified.
+Thus the Given Program is Successfully Done 
